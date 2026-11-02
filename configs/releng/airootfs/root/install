@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# setup wifi
+
 loadkeys ru
 setfont cyr-sun16
 timedatectl set-ntp true

@@ -56,23 +56,27 @@ gio set $HOME/Архив metadata::custom-icon file:///usr/share/icons/Newaita-r
 gio set $HOME/projects metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dracula-dark/places/64/folder-templates.svg
 gio set $HOME/yandex.disk metadata::custom-icon file:///usr/share/icons/Newaita-reborn-deep-purple-dark/places/64/folder-yandex-disk.svg
 gio set $HOME/mega.sync metadata::custom-icon file:///usr/share/icons/Newaita-reborn/places/24/folder-cloud.svg
-gio set $HOME/.config metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-gray.svg
-gio set $HOME/.local metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-brown.svg
-gio set $HOME/.local/backups metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-gray.svg
+gio set $HOME/.config metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-gray.svg
+gio set $HOME/.local metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-brown.svg
+gio set $HOME/.local/backups metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-gray.svg
 gio set $HOME/skylab metadata::custom-icon file:///usr/share/icons/Newaita-reborn-gray-dark/places/64/folder-favorites.svg
 
-gio set $HOME/projects/kodepix metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-green.svg
-gio set $HOME/projects/demo metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-light-brown.svg
-gio set $HOME/projects/skylab/bookstore metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-light-blue.svg
-gio set $HOME/projects/skylab metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-purple.svg
-gio set $HOME/projects/skylab/scripts metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-purple.svg
-gio set $HOME/projects/skylab/tools metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-gray.svg
-gio set $HOME/projects/skylab/video-collector metadata::custom-icon file:///usr/share/icons/Newaita-reborn-ubuntu-dark/places/64/folder-mojito.svg
+
+gio set $HOME/projects/kodepix metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-green.svg
+gio set $HOME/projects/demo metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-light-brown.svg
+gio set $HOME/projects/skylab metadata::custom-icon file:///usr/share/icons/Newaita-reborn/places/64/folder-mojito.svg
+gio set $HOME/projects/skylab/bookstore metadata::custom-icon file:///usr/share/icons/Newaita-reborn-fedora/places/64/folder-ebooks.svg
+gio set $HOME/projects/skylab/citrix-desktop-launcher metadata::custom-icon file:///usr/share/icons/Newaita-reborn-fedora/places/64/folder-wine.svg
+gio set $HOME/projects/skylab/video-dl metadata::custom-icon file:///usr/share/icons/Newaita-reborn-mint-dark/places/64/folder-videos.svg
+gio set $HOME/projects/skylab/skyos metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-cd.svg
+gio set $HOME/projects/skylab/qemu-vm-mgr metadata::custom-icon file:///usr/share/icons/Newaita-reborn-fedora/places/64/folder-remote.svg
+gio set $HOME/projects/skylab/scripts metadata::custom-icon file:///usr/share/icons/Newaita-reborn-nord/places/64/folder.svg
+gio set $HOME/projects/skylab/tools metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-gray.svg
 
 
 # connections
-nmcli c add con-name SkyNET ifname wlan0 type wifi ssid SkyNET wifi.band a wifi-sec.key-mgmt wpa-psk wifi-sec.psk rtyuehe1
-nmcli c add con-name "SkyNET Mobile" connection.autoconnect-priority 100 ifname wlan0 type wifi ssid "SkyNET Mobile" wifi-sec.key-mgmt wpa-psk wifi-sec.psk 12345678
+nmcli c add con-name SkyNET ifname wlp4s0 type wifi ipv6.method ignore ssid SkyNET wifi.band a wifi-sec.key-mgmt wpa-psk wifi-sec.psk rtyuehe1
+nmcli c add con-name "SkyNET Mobile" connection.autoconnect-priority 100 ifname wlp4s0 type wifi ipv6.method ignore ssid "SkyNET Mobile" wifi-sec.key-mgmt wpa-psk wifi-sec.psk 12345678
 
 nmcli c add con-name "ГПБТех" type vpn vpn-type openconnect ipv4.never-default true ipv6.method ignore \
 vpn.secrets "
