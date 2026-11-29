@@ -61,10 +61,7 @@ gio set $HOME/.local metadata::custom-icon file:///usr/share/icons/Newaita-rebor
 gio set $HOME/.local/backups metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-gray.svg
 gio set $HOME/skylab metadata::custom-icon file:///usr/share/icons/Newaita-reborn-gray-dark/places/64/folder-favorites.svg
 
-
-gio set $HOME/projects/kodepix metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-green.svg
-gio set $HOME/projects/demo metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-light-brown.svg
-gio set $HOME/projects/skylab metadata::custom-icon file:///usr/share/icons/Newaita-reborn/places/64/folder-mojito.svg
+gio set $HOME/projects/skylab metadata::custom-icon file:///usr/share/icons/Newaita-reborn-dark/places/64/folder-green.svg
 gio set $HOME/projects/skylab/bookstore metadata::custom-icon file:///usr/share/icons/Newaita-reborn-fedora/places/64/folder-ebooks.svg
 gio set $HOME/projects/skylab/citrix-desktop-launcher metadata::custom-icon file:///usr/share/icons/Newaita-reborn-fedora/places/64/folder-wine.svg
 gio set $HOME/projects/skylab/video-dl metadata::custom-icon file:///usr/share/icons/Newaita-reborn-mint-dark/places/64/folder-videos.svg
